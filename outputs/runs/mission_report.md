@@ -1,0 +1,168 @@
+# Mission Report
+
+- Mission time: `7500 s`
+- Capture goal: `20`
+- Debris captured: `15`
+- Remaining fleet fuel: `57.05 kg`
+- Collision-avoidance maneuvers: `101`
+- Fuel return-to-station constraint: `enabled`
+- Stations: `STATION-1, STATION-2, STATION-3`
+
+## Fleet
+
+- `SAT-1` fuel=`8.96` status=`intercepting` collected=`DEB-34, DEB-24`
+- `SAT-2` fuel=`8.30` status=`intercepting` collected=`DEB-4, DEB-31, DEB-12`
+- `SAT-3` fuel=`6.20` status=`avoiding` collected=`DEB-3`
+- `SAT-4` fuel=`5.09` status=`intercepting` collected=`DEB-28, DEB-7`
+- `SAT-5` fuel=`5.84` status=`intercepting` collected=`DEB-15, DEB-32, DEB-18`
+- `SAT-6` fuel=`6.78` status=`avoiding` collected=`DEB-5`
+- `SAT-7` fuel=`6.98` status=`intercepting` collected=`DEB-36, DEB-6`
+- `SAT-8` fuel=`8.90` status=`intercepting` collected=`DEB-35`
+
+## Event Feed
+
+- `T+   0s` Mission initialized
+- `T+   0s` SAT-6 won auction for DEB-5
+- `T+   0s` SAT-7 won auction for DEB-36
+- `T+   0s` SAT-1 won auction for DEB-34
+- `T+   0s` SAT-2 won auction for DEB-4
+- `T+   0s` SAT-3 won auction for DEB-3
+- `T+   0s` SAT-4 won auction for DEB-28
+- `T+   0s` SAT-5 won auction for DEB-15
+- `T+   0s` SAT-8 won auction for DEB-35
+- `T+1275s` SAT-2 captured DEB-4
+- `T+1275s` SAT-2 won auction for DEB-31
+- `T+1475s` SAT-6 captured DEB-5
+- `T+1475s` SAT-6 won auction for DEB-15
+- `T+1800s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+1825s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+1850s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+1875s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+1900s` SAT-8 captured DEB-35
+- `T+1900s` SAT-8 won auction for DEB-34
+- `T+1900s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+1925s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+1950s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+1975s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+2000s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2025s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2050s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+2075s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2100s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2125s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+2150s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2175s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2200s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+2225s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2250s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2275s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+2300s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2325s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2350s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+2375s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+2400s` SAT-5 captured DEB-15
+- `T+2400s` SAT-5 won auction for DEB-32
+- `T+2675s` SAT-7 captured DEB-36
+- `T+2675s` SAT-7 won auction for DEB-6
+- `T+3025s` SAT-2 captured DEB-31
+- `T+3025s` SAT-2 won auction for DEB-12
+- `T+3100s` SAT-1 captured DEB-34
+- `T+3100s` SAT-1 won auction for DEB-24
+- `T+3575s` SAT-3 captured DEB-3
+- `T+3575s` SAT-3 won auction for DEB-28
+- `T+3575s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3600s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+3625s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3650s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3675s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+3700s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3725s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3750s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+3775s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3800s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3825s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+3850s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3875s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3900s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+3925s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3950s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+3975s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+4000s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+4025s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+4050s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+4075s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+4100s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+4125s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+4150s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+4175s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+4200s` SAT-6 won auction for DEB-32
+- `T+4200s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+4200s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+4225s` SAT-4 captured DEB-28
+- `T+4225s` SAT-4 won auction for DEB-7
+- `T+4225s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+4250s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+4275s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+4300s` SAT-5 captured DEB-32
+- `T+4300s` SAT-5 won auction for DEB-18
+- `T+5075s` SAT-7 captured DEB-6
+- `T+5075s` SAT-7 won auction for DEB-13
+- `T+5175s` SAT-2 captured DEB-12
+- `T+5175s` SAT-2 won auction for DEB-26
+- `T+5975s` SAT-3 won auction for DEB-7
+- `T+6050s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6075s` SAT-6 won auction for DEB-18
+- `T+6075s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6075s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6100s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6100s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+6125s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6125s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6150s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6150s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6175s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6175s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+6200s` SAT-8 won auction for DEB-24
+- `T+6200s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6200s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6225s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6225s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6250s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6250s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+6275s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6275s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6300s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6300s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6325s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6325s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+6350s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6350s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6375s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6375s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6400s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6400s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+6425s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6425s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6450s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6450s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6475s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6475s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+6500s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6500s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6525s` SAT-1 captured DEB-24
+- `T+6525s` SAT-1 won auction for DEB-21
+- `T+6525s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6525s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6550s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6550s` SAT-5 yielded to SAT-6 for collision avoidance
+- `T+6575s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6575s` SAT-6 yielded to SAT-5 for collision avoidance
+- `T+6600s` SAT-5 captured DEB-18
+- `T+6600s` SAT-5 won auction for DEB-17
+- `T+6600s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6625s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6650s` SAT-3 yielded to SAT-4 for collision avoidance
+- `T+6675s` SAT-4 yielded to SAT-3 for collision avoidance
+- `T+6700s` SAT-4 captured DEB-7
+- `T+6700s` SAT-4 won auction for DEB-27
+- `T+7500s` Mission loop ended

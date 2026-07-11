@@ -1,0 +1,103 @@
+{
+  "time_s": 7500.0,
+  "steps": 300,
+  "capture_goal": 20,
+  "captured": 15,
+  "remaining_fuel_kg": 57.055,
+  "maneuvers": 101,
+  "station_return_enforced": true,
+  "stations": [
+    "STATION-1",
+    "STATION-2",
+    "STATION-3"
+  ],
+  "satellites": [
+    {
+      "sat_id": "SAT-1",
+      "fuel_kg": 8.956,
+      "status": "intercepting",
+      "assigned_debris_id": "DEB-21",
+      "collected_debris": [
+        "DEB-34",
+        "DEB-24"
+      ],
+      "maneuvers": 0
+    },
+    {
+      "sat_id": "SAT-2",
+      "fuel_kg": 8.302,
+      "status": "intercepting",
+      "assigned_debris_id": "DEB-26",
+      "collected_debris": [
+        "DEB-4",
+        "DEB-31",
+        "DEB-12"
+      ],
+      "maneuvers": 0
+    },
+    {
+      "sat_id": "SAT-3",
+      "fuel_kg": 6.2,
+      "status": "avoiding",
+      "assigned_debris_id": "DEB-7",
+      "collected_debris": [
+        "DEB-3"
+      ],
+      "maneuvers": 34
+    },
+    {
+      "sat_id": "SAT-4",
+      "fuel_kg": 5.092,
+      "status": "intercepting",
+      "assigned_debris_id": "DEB-27",
+      "collected_debris": [
+        "DEB-28",
+        "DEB-7"
+      ],
+      "maneuvers": 18
+    },
+    {
+      "sat_id": "SAT-5",
+      "fuel_kg": 5.842,
+      "status": "intercepting",
+      "assigned_debris_id": "DEB-17",
+      "collected_debris": [
+        "DEB-15",
+        "DEB-32",
+        "DEB-18"
+      ],
+      "maneuvers": 16
+    },
+    {
+      "sat_id": "SAT-6",
+      "fuel_kg": 6.781,
+      "status": "avoiding",
+      "assigned_debris_id": "DEB-18",
+      "collected_debris": [
+        "DEB-5"
+      ],
+      "maneuvers": 33
+    },
+    {
+      "sat_id": "SAT-7",
+      "fuel_kg": 6.977,
+      "status": "intercepting",
+      "assigned_debris_id": "DEB-13",
+      "collected_debris": [
+        "DEB-36",
+        "DEB-6"
+      ],
+      "maneuvers": 0
+    },
+    {
+      "sat_id": "SAT-8",
+      "fuel_kg": 8.904,
+      "status": "intercepting",
+      "assigned_debris_id": "DEB-24",
+      "collected_debris": [
+        "DEB-35"
+      ],
+      "maneuvers": 0
+    }
+  ]
+}

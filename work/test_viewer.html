@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orbital Swarm Globe Viewer</title>
+  <style>
+    :root {
+      --bg: #06111a;
+      --panel: #0c1a25;
+      --line: #1c3344;
+      --text: #dbf2ff;
+      --muted: #7eb6d6;
+      --accent: #45b7ff;
+      --good: #4ee29a;
+      --warn: #ffd166;
+      --bad: #ff6b57;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, #12324a 0%, transparent 28%),
+        radial-gradient(circle at bottom right, #0f2438 0%, transparent 25%),
+        var(--bg);
+      color: var(--text);
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 18px;
+      padding: 18px;
+      min-height: 100vh;
+    }
+    .panel {
+      background: rgba(12, 26, 37, 0.92);
+      border: 1px solid rgba(126, 182, 214, 0.14);
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+    .viewer {
+      padding: 14px;
+    }
+    .title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 6px 6px 14px;
+    }
+    .title h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 0.02em;
+    }
+    .title .meta {
+      color: var(--muted);
+      font-family: Consolas, monospace;
+      font-size: 13px;
+    }
+    canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+      background:
+        radial-gradient(circle at 50% 45%, rgba(54, 104, 144, 0.22), transparent 35%),
+        linear-gradient(180deg, #07131d 0%, #08131b 100%);
+      border: 1px solid rgba(126, 182, 214, 0.1);
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: auto auto 1fr auto;
+      gap: 12px;
+      align-items: center;
+      margin-top: 14px;
+      color: var(--muted);
+      font-family: Consolas, monospace;
+      font-size: 13px;
+    }
+    button, input[type="range"] {
+      accent-color: var(--accent);
+    }
+    button {
+      background: #112636;
+      color: var(--text);
+      border: 1px solid rgba(126, 182, 214, 0.16);
+      border-radius: 999px;
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+    .sidebar {
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      gap: 16px;
+      padding: 18px;
+    }
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: var(--text);
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .metric {
+      background: rgba(8, 18, 26, 0.72);
+      border: 1px solid rgba(126, 182, 214, 0.1);
+      border-radius: 14px;
+      padding: 12px;
+    }
+    .metric .label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .metric .value {
+      margin-top: 6px;
+      font: 600 22px Consolas, monospace;
+    }
+    .fleet, .feed {
+      display: grid;
+      gap: 8px;
+    }
+    .row {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(8, 18, 26, 0.72);
+      border: 1px solid rgba(126, 182, 214, 0.08);
+      font-family: Consolas, monospace;
+      font-size: 13px;
+    }
+    .caption {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <div class="panel viewer">
+      <div class="title">
+        <h1>Orbital Swarm Mission Globe</h1>
+        <div class="meta" id="meta"></div>
+      </div>
+      <canvas id="scene" width="920" height="760"></canvas>
+      <div class="controls">
+        <button id="toggle">Pause</button>
+        <label>Speed <input id="speed" type="range" min="60" max="900" step="20" value="280"></label>
+        <input id="scrub" type="range" min="0" max="0" step="1" value="0">
+        <span id="frameLabel">Frame 0</span>
+      </div>
+      <div class="caption">Blue edges are live assignments. Gray edges are opportunity / debris graph links. Yellow node is reserved for a future station if enabled.</div>
+    </div>
+    <div class="panel sidebar">
+      <div class="section">
+        <h2>Mission Metrics</h2>
+        <div class="metrics" id="metrics"></div>
+      </div>
+      <div class="section">
+        <h2>Fleet</h2>
+        <div class="fleet" id="fleet"></div>
+      </div>
+      <div class="section">
+        <h2>Event Feed</h2>
+        <div class="feed" id="feed"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const DATA = {"frames": [], "events": [], "max_radius_km": 1, "rotation_deg_per_frame": 1, "pitch_deg": 1};
+    const canvas = document.getElementById("scene");
+    const ctx = canvas.getContext("2d");
+    const toggle = document.getElementById("toggle");
+    const speed = document.getElementById("speed");
+    const scrub = document.getElementById("scrub");
+    const frameLabel = document.getElementById("frameLabel");
+    const meta = document.getElementById("meta");
+    const metricsEl = document.getElementById("metrics");
+    const fleetEl = document.getElementById("fleet");
+    const feedEl = document.getElementById("feed");
+
+    let frameIndex = 0;
+    let playing = true;
+    let yaw = 25;
+    scrub.max = Math.max(0, DATA.frames.length - 1);
+
+    function rotate(point, yawDeg, pitchDeg) {
+      const yawRad = yawDeg * Math.PI / 180;
+      const pitchRad = pitchDeg * Math.PI / 180;
+      const [x, y, z] = point;
+      const x1 = x * Math.cos(yawRad) - y * Math.sin(yawRad);
+      const y1 = x * Math.sin(yawRad) + y * Math.cos(yawRad);
+      const z1 = z;
+      const x2 = x1;
+      const y2 = y1 * Math.cos(pitchRad) - z1 * Math.sin(pitchRad);
+      const z2 = y1 * Math.sin(pitchRad) + z1 * Math.cos(pitchRad);
+      return [x2, y2, z2];
+    }
+
+    function project(point, scale) {
+      const [x, y, z] = rotate(point, yaw, DATA.pitch_deg);
+      const cam = 18000;
+      const perspective = cam / Math.max(1000, cam - z);
+      return [420 + x * scale * perspective, 380 - y * scale * perspective, z];
+    }
+
+    function drawEarth() {
+      ctx.beginPath();
+      ctx.fillStyle = "#123b66";
+      ctx.strokeStyle = "#88d7ff";
+      ctx.lineWidth = 2;
+      ctx.arc(420, 380, 120, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      const earthScale = 120 / 6371;
+      ctx.lineWidth = 1;
+      for (let latDeg = -60; latDeg <= 60; latDeg += 30) {
+        ctx.beginPath();
+        let started = false;
+        const lat = latDeg * Math.PI / 180;
+        for (let lonDeg = 0; lonDeg <= 360; lonDeg += 10) {
+          const lon = lonDeg * Math.PI / 180;
+          const x = 6371 * Math.cos(lat) * Math.cos(lon);
+          const y = 6371 * Math.cos(lat) * Math.sin(lon);
+          const z = 6371 * Math.sin(lat);
+          const [sx, sy, depth] = project([x, y, z], earthScale);
+          if (depth >= -2500) {
+            if (!started) { ctx.moveTo(sx, sy); started = true; }
+            else { ctx.lineTo(sx, sy); }
+          }
+        }
+        ctx.strokeStyle = "#295987";
+        ctx.stroke();
+      }
+
+      for (let lonDeg = 0; lonDeg < 360; lonDeg += 30) {
+        ctx.beginPath();
+        let started = false;
+        const lon = lonDeg * Math.PI / 180;
+        for (let latDeg = -90; latDeg <= 90; latDeg += 8) {
+          const lat = latDeg * Math.PI / 180;
+          const x = 6371 * Math.cos(lat) * Math.cos(lon);
+          const y = 6371 * Math.cos(lat) * Math.sin(lon);
+          const z = 6371 * Math.sin(lat);
+          const [sx, sy, depth] = project([x, y, z], earthScale);
+          if (depth >= -2500) {
+            if (!started) { ctx.moveTo(sx, sy); started = true; }
+            else { ctx.lineTo(sx, sy); }
+          }
+        }
+        ctx.strokeStyle = "#214d78";
+        ctx.stroke();
+      }
+    }
+
+    function drawOrbitPath(orbit, scale) {
+      const points = [];
+      for (let i = 0; i <= 80; i++) {
+        const phase = (orbit.phase_deg + (360 * i / 80)) % 360;
+        const phaseRad = phase * Math.PI / 180;
+        const inc = orbit.inclination_deg * Math.PI / 180;
+        const raan = orbit.raan_deg * Math.PI / 180;
+        const r = orbit.semi_major_axis_km;
+        const xOrb = r * Math.cos(phaseRad);
+        const yOrb = r * Math.sin(phaseRad);
+        const x = xOrb * Math.cos(raan) - yOrb * Math.cos(inc) * Math.sin(raan);
+        const y = xOrb * Math.sin(raan) + yOrb * Math.cos(inc) * Math.cos(raan);
+        const z = yOrb * Math.sin(inc);
+        points.push([x, y, z]);
+      }
+      for (let i = 0; i < points.length - 1; i++) {
+        const a = project(points[i], scale);
+        const b = project(points[i + 1], scale);
+        ctx.strokeStyle = ((a[2] + b[2]) / 2) < 0 ? "#1c3d52" : "#315f79";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(a[0], a[1]);
+        ctx.lineTo(b[0], b[1]);
+        ctx.stroke();
+      }
+    }
+
+    function render(frame) {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const scale = 290 / DATA.max_radius_km;
+
+      drawEarth();
+      frame.orbits.forEach(orbit => drawOrbitPath(orbit, scale));
+
+      const positions = Object.fromEntries(frame.graph.nodes.map(node => [node.id, node.position]));
+      const edges = frame.graph.edges.map(edge => {
+        const a = project(positions[edge.source], scale);
+        const b = project(positions[edge.target], scale);
+        const avgDepth = (a[2] + b[2]) / 2;
+        return { edge, a, b, avgDepth };
+      }).sort((l, r) => l.avgDepth - r.avgDepth);
+
+      edges.forEach(({ edge, a, b }) => {
+        const styles = {
+          debris_mesh: ["#2f4660", 1],
+          opportunity: ["#4d6b8a", 1],
+          assignment: ["#42b3ff", 2],
+        };
+        const [color, width] = styles[edge.kind] || ["#4d6b8a", 1];
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.beginPath();
+        ctx.moveTo(a[0], a[1]);
+        ctx.lineTo(b[0], b[1]);
+        ctx.stroke();
+        if (edge.kind === "assignment") {
+          const mx = (a[0] + b[0]) / 2;
+          const my = (a[1] + b[1]) / 2;
+          ctx.fillStyle = "#8bd9ff";
+          ctx.beginPath();
+          ctx.arc(mx, my, 3, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      });
+
+      const nodes = frame.graph.nodes.map(node => {
+        const projected = project(node.position, scale);
+        return { node, projected };
+      }).sort((l, r) => l.projected[2] - r.projected[2]);
+
+      ctx.font = "12px Consolas";
+      ctx.textBaseline = "middle";
+      nodes.forEach(({ node, projected }) => {
+        const [x, y] = projected;
+        let color = "#4ee29a";
+        if (node.kind === "debris") color = "#ff6b57";
+        if (node.kind === "station") color = "#ffd166";
+        if (node.kind === "satellite" && node.status === "avoiding") color = "#ffd166";
+        const radius = node.kind === "debris" ? 4 : 6;
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.arc(x, y, radius, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = "#d9eef9";
+        ctx.fillText(node.id, x + 10, y - 2);
+      });
+
+      meta.textContent = `T+ ${Math.round(frame.time_s)} s | Captured ${frame.summary.captured}/${frame.summary.capture_goal} | Fuel ${frame.summary.remaining_fuel_kg.toFixed(2)} kg`;
+      frameLabel.textContent = `Frame ${frameIndex + 1}/${DATA.frames.length}`;
+      scrub.value = String(frameIndex);
+
+      metricsEl.innerHTML = [
+        ["Captured", frame.summary.captured],
+        ["Fuel (kg)", frame.summary.remaining_fuel_kg.toFixed(2)],
+        ["Maneuvers", frame.summary.maneuvers],
+        ["Nodes", frame.graph.nodes.length],
+      ].map(([label, value]) => `<div class="metric"><div class="label">${label}</div><div class="value">${value}</div></div>`).join("");
+
+      fleetEl.innerHTML = frame.summary.satellites.map(sat =>
+        `<div class="row">${sat.sat_id} fuel=${sat.fuel_kg.toFixed(2)} task=${sat.assigned_debris_id || "-"} status=${sat.status}</div>`
+      ).join("");
+
+      const feedEvents = DATA.events.filter(event => event.time_s <= frame.time_s).slice(-12);
+      feedEl.innerHTML = feedEvents.map(event =>
+        `<div class="row">[${Math.round(event.time_s)}s] ${event.message}</div>`
+      ).join("");
+    }
+
+    function tick() {
+      const frame = DATA.frames[frameIndex];
+      yaw = (yaw + DATA.rotation_deg_per_frame) % 360;
+      render(frame);
+      if (playing) {
+        frameIndex = Math.min(DATA.frames.length - 1, frameIndex + 1);
+      }
+      window.setTimeout(tick, Number(speed.value));
+    }
+
+    toggle.addEventListener("click", () => {
+      playing = !playing;
+      toggle.textContent = playing ? "Pause" : "Play";
+    });
+
+    scrub.addEventListener("input", () => {
+      frameIndex = Number(scrub.value);
+      render(DATA.frames[frameIndex]);
+    });
+
+    render(DATA.frames[0]);
+    tick();
+  </script>
+</body>
+</html>

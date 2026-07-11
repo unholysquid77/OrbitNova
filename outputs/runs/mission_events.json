@@ -1,0 +1,1599 @@
+[
+  {
+    "time_s": 0.0,
+    "event_type": "start",
+    "message": "Mission initialized",
+    "metadata": {
+      "capture_goal": 20
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-6 won auction for DEB-5",
+    "metadata": {
+      "round": 1,
+      "score": 2.396,
+      "fuel_cost_kg": 0.292,
+      "eta_s": 1453.9,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.609
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-7 won auction for DEB-36",
+    "metadata": {
+      "round": 1,
+      "score": 11.101,
+      "fuel_cost_kg": 0.493,
+      "eta_s": 2653.4,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.326
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-1 won auction for DEB-34",
+    "metadata": {
+      "round": 1,
+      "score": 17.272,
+      "fuel_cost_kg": 0.493,
+      "eta_s": 3083.0,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 0.545
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-2 won auction for DEB-4",
+    "metadata": {
+      "round": 1,
+      "score": 18.114,
+      "fuel_cost_kg": 0.23,
+      "eta_s": 1262.1,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 1.079
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-3 won auction for DEB-3",
+    "metadata": {
+      "round": 1,
+      "score": 24.258,
+      "fuel_cost_kg": 0.526,
+      "eta_s": 3557.6,
+      "return_station_id": "STATION-2",
+      "return_fuel_cost_kg": 0.491
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-4 won auction for DEB-28",
+    "metadata": {
+      "round": 1,
+      "score": 25.213,
+      "fuel_cost_kg": 0.688,
+      "eta_s": 4209.6,
+      "return_station_id": "STATION-2",
+      "return_fuel_cost_kg": 0.312
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-5 won auction for DEB-15",
+    "metadata": {
+      "round": 1,
+      "score": 27.82,
+      "fuel_cost_kg": 0.612,
+      "eta_s": 2388.8,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.563
+    }
+  },
+  {
+    "time_s": 0.0,
+    "event_type": "assignment",
+    "message": "SAT-8 won auction for DEB-35",
+    "metadata": {
+      "round": 1,
+      "score": 34.095,
+      "fuel_cost_kg": 0.364,
+      "eta_s": 1897.1,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 1.16
+    }
+  },
+  {
+    "time_s": 1275.0,
+    "event_type": "capture",
+    "message": "SAT-2 captured DEB-4",
+    "metadata": {
+      "captured_total": 1
+    }
+  },
+  {
+    "time_s": 1275.0,
+    "event_type": "assignment",
+    "message": "SAT-2 won auction for DEB-31",
+    "metadata": {
+      "round": 2,
+      "score": 25.265,
+      "fuel_cost_kg": 0.315,
+      "eta_s": 1734.2,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 1.043
+    }
+  },
+  {
+    "time_s": 1475.0,
+    "event_type": "capture",
+    "message": "SAT-6 captured DEB-5",
+    "metadata": {
+      "captured_total": 2
+    }
+  },
+  {
+    "time_s": 1475.0,
+    "event_type": "assignment",
+    "message": "SAT-6 won auction for DEB-15",
+    "metadata": {
+      "round": 3,
+      "score": 32.807,
+      "fuel_cost_kg": 0.537,
+      "eta_s": 2704.8,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.562
+    }
+  },
+  {
+    "time_s": 1800.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2400.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 1825.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2400.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 1850.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 1875.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 1900.0,
+    "event_type": "capture",
+    "message": "SAT-8 captured DEB-35",
+    "metadata": {
+      "captured_total": 3
+    }
+  },
+  {
+    "time_s": 1900.0,
+    "event_type": "assignment",
+    "message": "SAT-8 won auction for DEB-34",
+    "metadata": {
+      "round": 4,
+      "score": 45.157,
+      "fuel_cost_kg": 0.805,
+      "eta_s": 4285.2,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 0.544
+    }
+  },
+  {
+    "time_s": 1900.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 1925.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 1950.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 1975.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2000.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2025.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2050.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2075.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2100.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2125.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2150.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2175.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2200.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2225.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2250.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2275.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2300.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2325.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2350.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2375.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 2400.0,
+    "event_type": "capture",
+    "message": "SAT-5 captured DEB-15",
+    "metadata": {
+      "captured_total": 4
+    }
+  },
+  {
+    "time_s": 2400.0,
+    "event_type": "assignment",
+    "message": "SAT-5 won auction for DEB-32",
+    "metadata": {
+      "round": 5,
+      "score": 20.191,
+      "fuel_cost_kg": 0.298,
+      "eta_s": 1877.4,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.674
+    }
+  },
+  {
+    "time_s": 2675.0,
+    "event_type": "capture",
+    "message": "SAT-7 captured DEB-36",
+    "metadata": {
+      "captured_total": 5
+    }
+  },
+  {
+    "time_s": 2675.0,
+    "event_type": "assignment",
+    "message": "SAT-7 won auction for DEB-6",
+    "metadata": {
+      "round": 6,
+      "score": 28.762,
+      "fuel_cost_kg": 0.39,
+      "eta_s": 2375.9,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.498
+    }
+  },
+  {
+    "time_s": 3025.0,
+    "event_type": "capture",
+    "message": "SAT-2 captured DEB-31",
+    "metadata": {
+      "captured_total": 6
+    }
+  },
+  {
+    "time_s": 3025.0,
+    "event_type": "assignment",
+    "message": "SAT-2 won auction for DEB-12",
+    "metadata": {
+      "round": 7,
+      "score": 38.894,
+      "fuel_cost_kg": 0.344,
+      "eta_s": 2129.0,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 1.147
+    }
+  },
+  {
+    "time_s": 3100.0,
+    "event_type": "capture",
+    "message": "SAT-1 captured DEB-34",
+    "metadata": {
+      "captured_total": 7
+    }
+  },
+  {
+    "time_s": 3100.0,
+    "event_type": "assignment",
+    "message": "SAT-1 won auction for DEB-24",
+    "metadata": {
+      "round": 8,
+      "score": 49.5,
+      "fuel_cost_kg": 0.73,
+      "eta_s": 3401.3,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 0.773
+    }
+  },
+  {
+    "time_s": 3575.0,
+    "event_type": "capture",
+    "message": "SAT-3 captured DEB-3",
+    "metadata": {
+      "captured_total": 8
+    }
+  },
+  {
+    "time_s": 3575.0,
+    "event_type": "assignment",
+    "message": "SAT-3 won auction for DEB-28",
+    "metadata": {
+      "round": 9,
+      "score": 19.976,
+      "fuel_cost_kg": 0.531,
+      "eta_s": 2381.1,
+      "return_station_id": "STATION-2",
+      "return_fuel_cost_kg": 0.313
+    }
+  },
+  {
+    "time_s": 3575.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2400.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3600.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2400.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3625.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3650.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3675.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3700.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3725.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3750.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3775.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3800.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3825.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3850.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3875.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3900.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3925.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3950.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 3975.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4000.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4025.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4050.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4075.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4100.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4125.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4150.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4175.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1800.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4200.0,
+    "event_type": "assignment",
+    "message": "SAT-6 won auction for DEB-32",
+    "metadata": {
+      "round": 10,
+      "score": 20.44,
+      "fuel_cost_kg": 0.297,
+      "eta_s": 1867.7,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.672
+    }
+  },
+  {
+    "time_s": 4200.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1800.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4200.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4225.0,
+    "event_type": "capture",
+    "message": "SAT-4 captured DEB-28",
+    "metadata": {
+      "captured_total": 9
+    }
+  },
+  {
+    "time_s": 4225.0,
+    "event_type": "assignment",
+    "message": "SAT-4 won auction for DEB-7",
+    "metadata": {
+      "round": 11,
+      "score": 31.715,
+      "fuel_cost_kg": 0.422,
+      "eta_s": 2456.6,
+      "return_station_id": "STATION-2",
+      "return_fuel_cost_kg": 0.527
+    }
+  },
+  {
+    "time_s": 4225.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4250.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4275.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1800.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 4300.0,
+    "event_type": "capture",
+    "message": "SAT-5 captured DEB-32",
+    "metadata": {
+      "captured_total": 10
+    }
+  },
+  {
+    "time_s": 4300.0,
+    "event_type": "assignment",
+    "message": "SAT-5 won auction for DEB-18",
+    "metadata": {
+      "round": 12,
+      "score": 30.938,
+      "fuel_cost_kg": 0.354,
+      "eta_s": 2290.4,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.84
+    }
+  },
+  {
+    "time_s": 5075.0,
+    "event_type": "capture",
+    "message": "SAT-7 captured DEB-6",
+    "metadata": {
+      "captured_total": 11
+    }
+  },
+  {
+    "time_s": 5075.0,
+    "event_type": "assignment",
+    "message": "SAT-7 won auction for DEB-13",
+    "metadata": {
+      "round": 13,
+      "score": 71.96,
+      "fuel_cost_kg": 1.041,
+      "eta_s": 4391.0,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.814
+    }
+  },
+  {
+    "time_s": 5175.0,
+    "event_type": "capture",
+    "message": "SAT-2 captured DEB-12",
+    "metadata": {
+      "captured_total": 12
+    }
+  },
+  {
+    "time_s": 5175.0,
+    "event_type": "assignment",
+    "message": "SAT-2 won auction for DEB-26",
+    "metadata": {
+      "round": 14,
+      "score": 66.582,
+      "fuel_cost_kg": 0.809,
+      "eta_s": 3282.2,
+      "return_station_id": "STATION-2",
+      "return_fuel_cost_kg": 0.81
+    }
+  },
+  {
+    "time_s": 5975.0,
+    "event_type": "assignment",
+    "message": "SAT-3 won auction for DEB-7",
+    "metadata": {
+      "round": 15,
+      "score": 31.724,
+      "fuel_cost_kg": 0.422,
+      "eta_s": 2455.8,
+      "return_station_id": "STATION-2",
+      "return_fuel_cost_kg": 0.527
+    }
+  },
+  {
+    "time_s": 6050.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2400.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6075.0,
+    "event_type": "assignment",
+    "message": "SAT-6 won auction for DEB-18",
+    "metadata": {
+      "round": 16,
+      "score": 23.203,
+      "fuel_cost_kg": 0.353,
+      "eta_s": 2284.4,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.837
+    }
+  },
+  {
+    "time_s": 6075.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2400.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6075.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6100.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6100.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6125.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6125.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6150.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2340.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6150.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6175.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6175.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6200.0,
+    "event_type": "assignment",
+    "message": "SAT-8 won auction for DEB-24",
+    "metadata": {
+      "round": 17,
+      "score": 48.919,
+      "fuel_cost_kg": 0.727,
+      "eta_s": 3379.9,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 0.774
+    }
+  },
+  {
+    "time_s": 6200.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2280.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6200.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6225.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6225.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6250.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2220.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6250.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6275.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6275.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6300.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6300.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6325.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2160.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6325.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6350.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6350.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6375.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2100.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6375.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6400.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6400.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6425.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6425.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6450.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 2040.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6450.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6475.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6475.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6500.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1980.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6500.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6525.0,
+    "event_type": "capture",
+    "message": "SAT-1 captured DEB-24",
+    "metadata": {
+      "captured_total": 13
+    }
+  },
+  {
+    "time_s": 6525.0,
+    "event_type": "assignment",
+    "message": "SAT-1 won auction for DEB-21",
+    "metadata": {
+      "round": 18,
+      "score": 55.247,
+      "fuel_cost_kg": 0.421,
+      "eta_s": 2405.8,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 0.986
+    }
+  },
+  {
+    "time_s": 6525.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6525.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6550.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1920.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6550.0,
+    "event_type": "avoidance",
+    "message": "SAT-5 yielded to SAT-6 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6575.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6575.0,
+    "event_type": "avoidance",
+    "message": "SAT-6 yielded to SAT-5 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1800.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6600.0,
+    "event_type": "capture",
+    "message": "SAT-5 captured DEB-18",
+    "metadata": {
+      "captured_total": 14
+    }
+  },
+  {
+    "time_s": 6600.0,
+    "event_type": "assignment",
+    "message": "SAT-5 won auction for DEB-17",
+    "metadata": {
+      "round": 19,
+      "score": 48.137,
+      "fuel_cost_kg": 0.314,
+      "eta_s": 1447.1,
+      "return_station_id": "STATION-3",
+      "return_fuel_cost_kg": 0.917
+    }
+  },
+  {
+    "time_s": 6600.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6625.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1860.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6650.0,
+    "event_type": "avoidance",
+    "message": "SAT-3 yielded to SAT-4 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1800.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6675.0,
+    "event_type": "avoidance",
+    "message": "SAT-4 yielded to SAT-3 for collision avoidance",
+    "metadata": {
+      "miss_distance_km": 0.0,
+      "time_to_ca_s": 1800.0,
+      "fuel_cost_kg": 0.08
+    }
+  },
+  {
+    "time_s": 6700.0,
+    "event_type": "capture",
+    "message": "SAT-4 captured DEB-7",
+    "metadata": {
+      "captured_total": 15
+    }
+  },
+  {
+    "time_s": 6700.0,
+    "event_type": "assignment",
+    "message": "SAT-4 won auction for DEB-27",
+    "metadata": {
+      "round": 20,
+      "score": 38.957,
+      "fuel_cost_kg": 0.558,
+      "eta_s": 2482.2,
+      "return_station_id": "STATION-1",
+      "return_fuel_cost_kg": 0.731
+    }
+  },
+  {
+    "time_s": 7500.0,
+    "event_type": "summary",
+    "message": "Mission loop ended",
+    "metadata": {
+      "time_s": 7500.0,
+      "steps": 300,
+      "capture_goal": 20,
+      "captured": 15,
+      "remaining_fuel_kg": 57.055,
+      "maneuvers": 101,
+      "station_return_enforced": true,
+      "stations": [
+        "STATION-1",
+        "STATION-2",
+        "STATION-3"
+      ],
+      "satellites": [
+        {
+          "sat_id": "SAT-1",
+          "fuel_kg": 8.956,
+          "status": "intercepting",
+          "assigned_debris_id": "DEB-21",
+          "collected_debris": [
+            "DEB-34",
+            "DEB-24"
+          ],
+          "maneuvers": 0
+        },
+        {
+          "sat_id": "SAT-2",
+          "fuel_kg": 8.302,
+          "status": "intercepting",
+          "assigned_debris_id": "DEB-26",
+          "collected_debris": [
+            "DEB-4",
+            "DEB-31",
+            "DEB-12"
+          ],
+          "maneuvers": 0
+        },
+        {
+          "sat_id": "SAT-3",
+          "fuel_kg": 6.2,
+          "status": "avoiding",
+          "assigned_debris_id": "DEB-7",
+          "collected_debris": [
+            "DEB-3"
+          ],
+          "maneuvers": 34
+        },
+        {
+          "sat_id": "SAT-4",
+          "fuel_kg": 5.092,
+          "status": "intercepting",
+          "assigned_debris_id": "DEB-27",
+          "collected_debris": [
+            "DEB-28",
+            "DEB-7"
+          ],
+          "maneuvers": 18
+        },
+        {
+          "sat_id": "SAT-5",
+          "fuel_kg": 5.842,
+          "status": "intercepting",
+          "assigned_debris_id": "DEB-17",
+          "collected_debris": [
+            "DEB-15",
+            "DEB-32",
+            "DEB-18"
+          ],
+          "maneuvers": 16
+        },
+        {
+          "sat_id": "SAT-6",
+          "fuel_kg": 6.781,
+          "status": "avoiding",
+          "assigned_debris_id": "DEB-18",
+          "collected_debris": [
+            "DEB-5"
+          ],
+          "maneuvers": 33
+        },
+        {
+          "sat_id": "SAT-7",
+          "fuel_kg": 6.977,
+          "status": "intercepting",
+          "assigned_debris_id": "DEB-13",
+          "collected_debris": [
+            "DEB-36",
+            "DEB-6"
+          ],
+          "maneuvers": 0
+        },
+        {
+          "sat_id": "SAT-8",
+          "fuel_kg": 8.904,
+          "status": "intercepting",
+          "assigned_debris_id": "DEB-24",
+          "collected_debris": [
+            "DEB-35"
+          ],
+          "maneuvers": 0
+        }
+      ]
+    }
+  }
+]

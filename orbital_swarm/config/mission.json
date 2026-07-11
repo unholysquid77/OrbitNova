@@ -1,0 +1,46 @@
+{
+  "mission_name": "Orbital Swarm Debris Collector",
+  "capture_goal": 20,
+  "danger_radius_km": 5.0,
+  "collision_lookahead_s": 2400.0,
+  "fuel_policy": {
+    "enforce_station_return": true,
+    "minimum_reserve_kg": 0.25
+  },
+  "stations": [
+    {
+      "enabled": true,
+      "station_id": "STATION-1",
+      "orbit": {
+        "semi_major_axis_km": 7094.0,
+        "inclination_deg": 98.4,
+        "raan_deg": 4.1,
+        "phase_deg": 94.3
+      }
+    },
+    {
+      "enabled": true,
+      "station_id": "STATION-2",
+      "orbit": {
+        "semi_major_axis_km": 7099.2,
+        "inclination_deg": 97.9,
+        "raan_deg": 117.8,
+        "phase_deg": 3.5
+      }
+    },
+    {
+      "enabled": true,
+      "station_id": "STATION-3",
+      "orbit": {
+        "semi_major_axis_km": 7100.2,
+        "inclination_deg": 98.7,
+        "raan_deg": 252.1,
+        "phase_deg": 196.4
+      }
+    }
+  ],
+  "visualization": {
+    "globe_rotation_deg_per_step": 1.2,
+    "pitch_deg": 24.0
+  }
+}

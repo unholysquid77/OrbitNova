@@ -1,0 +1,440 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+WorldInfo { basicTimeStep 32 }
+Viewpoint { orientation 0.25 0.95 0.18 1.2 position 0 220 480 }
+TexturedBackground {}
+TexturedBackgroundLight {}
+Shape { geometry Sphere { radius 24 } appearance PBRAppearance { baseColor 0.1 0.36 0.75 metalness 0 roughness 0.35 } }
+DEF SAT-1 Transform {
+  translation -30 60 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF SAT-2 Transform {
+  translation -12 64 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF SAT-3 Transform {
+  translation 6 68 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF SAT-4 Transform {
+  translation 24 72 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF SAT-5 Transform {
+  translation 42 76 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF SAT-6 Transform {
+  translation 60 80 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF SAT-7 Transform {
+  translation 78 84 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF SAT-8 Transform {
+  translation 96 88 0
+  children [
+    Shape {
+      geometry Sphere { radius 3 }
+      appearance PBRAppearance { baseColor 0.3 0.9 0.6 roughness 0.4 }
+    }
+  ]
+}
+DEF DEB-1 Transform {
+  translation -50 100 40
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-2 Transform {
+  translation -36 105 48
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-3 Transform {
+  translation -22 110 56
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-4 Transform {
+  translation -8 115 64
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-5 Transform {
+  translation 6 100 72
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-6 Transform {
+  translation 20 105 80
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-7 Transform {
+  translation 34 110 88
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-8 Transform {
+  translation 48 115 96
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-9 Transform {
+  translation 62 100 104
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-10 Transform {
+  translation 76 105 112
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-11 Transform {
+  translation 90 110 120
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-12 Transform {
+  translation 104 115 128
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-13 Transform {
+  translation 118 100 136
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-14 Transform {
+  translation 132 105 144
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-15 Transform {
+  translation 146 110 152
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-16 Transform {
+  translation 160 115 160
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-17 Transform {
+  translation 174 100 168
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-18 Transform {
+  translation 188 105 176
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-19 Transform {
+  translation 202 110 184
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-20 Transform {
+  translation 216 115 192
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-21 Transform {
+  translation 230 100 200
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-22 Transform {
+  translation 244 105 208
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-23 Transform {
+  translation 258 110 216
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-24 Transform {
+  translation 272 115 224
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-25 Transform {
+  translation 286 100 232
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-26 Transform {
+  translation 300 105 240
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-27 Transform {
+  translation 314 110 248
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-28 Transform {
+  translation 328 115 256
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-29 Transform {
+  translation 342 100 264
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-30 Transform {
+  translation 356 105 272
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-31 Transform {
+  translation 370 110 280
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-32 Transform {
+  translation 384 115 288
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-33 Transform {
+  translation 398 100 296
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-34 Transform {
+  translation 412 105 304
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-35 Transform {
+  translation 426 110 312
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-36 Transform {
+  translation 440 115 320
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-37 Transform {
+  translation 454 100 328
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-38 Transform {
+  translation 468 105 336
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-39 Transform {
+  translation 482 110 344
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}
+DEF DEB-40 Transform {
+  translation 496 115 352
+  children [
+    Shape {
+      geometry Sphere { radius 1.5 }
+      appearance PBRAppearance { baseColor 0.95 0.4 0.3 roughness 0.7 }
+    }
+  ]
+}

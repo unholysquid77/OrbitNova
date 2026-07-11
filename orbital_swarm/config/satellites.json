@@ -1,0 +1,116 @@
+{
+  "satellites": [
+    {
+      "sat_id": "SAT-1",
+      "orbit": {
+        "semi_major_axis_km": 7089.2,
+        "inclination_deg": 96.6,
+        "raan_deg": -4.5,
+        "phase_deg": 80.4
+      },
+      "fuel_kg": 10.6,
+      "dry_mass_kg": 243.8,
+      "max_delta_v_m_s": 253.5,
+      "priority": 1,
+      "confidence": 0.9
+    },
+    {
+      "sat_id": "SAT-2",
+      "orbit": {
+        "semi_major_axis_km": 7071.0,
+        "inclination_deg": 96.7,
+        "raan_deg": 39.7,
+        "phase_deg": 216.7
+      },
+      "fuel_kg": 10.0,
+      "dry_mass_kg": 244.3,
+      "max_delta_v_m_s": 242.1,
+      "priority": 4,
+      "confidence": 0.85
+    },
+    {
+      "sat_id": "SAT-3",
+      "orbit": {
+        "semi_major_axis_km": 7087.7,
+        "inclination_deg": 98.5,
+        "raan_deg": 80.1,
+        "phase_deg": 290.1
+      },
+      "fuel_kg": 10.4,
+      "dry_mass_kg": 239.4,
+      "max_delta_v_m_s": 209.3,
+      "priority": 3,
+      "confidence": 0.83
+    },
+    {
+      "sat_id": "SAT-4",
+      "orbit": {
+        "semi_major_axis_km": 7081.4,
+        "inclination_deg": 97.4,
+        "raan_deg": 131.9,
+        "phase_deg": 95.2
+      },
+      "fuel_kg": 8.2,
+      "dry_mass_kg": 241.0,
+      "max_delta_v_m_s": 207.5,
+      "priority": 4,
+      "confidence": 0.83
+    },
+    {
+      "sat_id": "SAT-5",
+      "orbit": {
+        "semi_major_axis_km": 7078.8,
+        "inclination_deg": 98.1,
+        "raan_deg": 187.7,
+        "phase_deg": 130.2
+      },
+      "fuel_kg": 8.7,
+      "dry_mass_kg": 235.9,
+      "max_delta_v_m_s": 239.7,
+      "priority": 3,
+      "confidence": 0.96
+    },
+    {
+      "sat_id": "SAT-6",
+      "orbit": {
+        "semi_major_axis_km": 7095.7,
+        "inclination_deg": 98.7,
+        "raan_deg": 222.6,
+        "phase_deg": 163.2
+      },
+      "fuel_kg": 10.9,
+      "dry_mass_kg": 237.1,
+      "max_delta_v_m_s": 221.3,
+      "priority": 3,
+      "confidence": 0.92
+    },
+    {
+      "sat_id": "SAT-7",
+      "orbit": {
+        "semi_major_axis_km": 7090.5,
+        "inclination_deg": 96.7,
+        "raan_deg": 272.7,
+        "phase_deg": 192.3
+      },
+      "fuel_kg": 8.9,
+      "dry_mass_kg": 241.0,
+      "max_delta_v_m_s": 216.2,
+      "priority": 5,
+      "confidence": 0.85
+    },
+    {
+      "sat_id": "SAT-8",
+      "orbit": {
+        "semi_major_axis_km": 7079.7,
+        "inclination_deg": 98.4,
+        "raan_deg": 306.1,
+        "phase_deg": 295.8
+      },
+      "fuel_kg": 10.8,
+      "dry_mass_kg": 240.2,
+      "max_delta_v_m_s": 204.0,
+      "priority": 5,
+      "confidence": 0.94
+    }
+  ]
+}

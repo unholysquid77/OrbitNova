@@ -1,0 +1,444 @@
+{
+  "debris": [
+    {
+      "debris_id": "DEB-1",
+      "orbit": {
+        "semi_major_axis_km": 7079.4,
+        "inclination_deg": 98.1,
+        "raan_deg": 142.4,
+        "phase_deg": 329.2
+      },
+      "size_class": "medium",
+      "priority": 2
+    },
+    {
+      "debris_id": "DEB-2",
+      "orbit": {
+        "semi_major_axis_km": 7077.9,
+        "inclination_deg": 97.1,
+        "raan_deg": 202.1,
+        "phase_deg": 94.6
+      },
+      "size_class": "large",
+      "priority": 4
+    },
+    {
+      "debris_id": "DEB-3",
+      "orbit": {
+        "semi_major_axis_km": 7096.9,
+        "inclination_deg": 97.5,
+        "raan_deg": 79.0,
+        "phase_deg": 359.1
+      },
+      "size_class": "large",
+      "priority": 4
+    },
+    {
+      "debris_id": "DEB-4",
+      "orbit": {
+        "semi_major_axis_km": 7072.7,
+        "inclination_deg": 96.6,
+        "raan_deg": 39.5,
+        "phase_deg": 225.9
+      },
+      "size_class": "large",
+      "priority": 4
+    },
+    {
+      "debris_id": "DEB-5",
+      "orbit": {
+        "semi_major_axis_km": 7087.9,
+        "inclination_deg": 97.5,
+        "raan_deg": 214.5,
+        "phase_deg": 168.5
+      },
+      "size_class": "medium",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-6",
+      "orbit": {
+        "semi_major_axis_km": 7095.8,
+        "inclination_deg": 96.5,
+        "raan_deg": 259.5,
+        "phase_deg": 245.4
+      },
+      "size_class": "large",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-7",
+      "orbit": {
+        "semi_major_axis_km": 7093.1,
+        "inclination_deg": 97.4,
+        "raan_deg": 105.7,
+        "phase_deg": 56.9
+      },
+      "size_class": "small",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-8",
+      "orbit": {
+        "semi_major_axis_km": 7099.2,
+        "inclination_deg": 98.4,
+        "raan_deg": 182.8,
+        "phase_deg": 38.3
+      },
+      "size_class": "large",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-9",
+      "orbit": {
+        "semi_major_axis_km": 7095.3,
+        "inclination_deg": 97.8,
+        "raan_deg": 71.6,
+        "phase_deg": 134.6
+      },
+      "size_class": "small",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-10",
+      "orbit": {
+        "semi_major_axis_km": 7098.6,
+        "inclination_deg": 98.8,
+        "raan_deg": 330.7,
+        "phase_deg": 215.6
+      },
+      "size_class": "medium",
+      "priority": 1
+    },
+    {
+      "debris_id": "DEB-11",
+      "orbit": {
+        "semi_major_axis_km": 7073.4,
+        "inclination_deg": 97.4,
+        "raan_deg": 354.7,
+        "phase_deg": 290.4
+      },
+      "size_class": "small",
+      "priority": 1
+    },
+    {
+      "debris_id": "DEB-12",
+      "orbit": {
+        "semi_major_axis_km": 7077.2,
+        "inclination_deg": 97.9,
+        "raan_deg": 28.4,
+        "phase_deg": 263.5
+      },
+      "size_class": "small",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-13",
+      "orbit": {
+        "semi_major_axis_km": 7093.0,
+        "inclination_deg": 96.8,
+        "raan_deg": 171.1,
+        "phase_deg": 197.9
+      },
+      "size_class": "medium",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-14",
+      "orbit": {
+        "semi_major_axis_km": 7096.2,
+        "inclination_deg": 97.6,
+        "raan_deg": 76.2,
+        "phase_deg": 194.1
+      },
+      "size_class": "large",
+      "priority": 2
+    },
+    {
+      "debris_id": "DEB-15",
+      "orbit": {
+        "semi_major_axis_km": 7091.4,
+        "inclination_deg": 97.5,
+        "raan_deg": 241.8,
+        "phase_deg": 134.4
+      },
+      "size_class": "large",
+      "priority": 4
+    },
+    {
+      "debris_id": "DEB-16",
+      "orbit": {
+        "semi_major_axis_km": 7073.6,
+        "inclination_deg": 97.1,
+        "raan_deg": 121.7,
+        "phase_deg": 211.8
+      },
+      "size_class": "small",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-17",
+      "orbit": {
+        "semi_major_axis_km": 7076.6,
+        "inclination_deg": 96.7,
+        "raan_deg": 227.2,
+        "phase_deg": 82.4
+      },
+      "size_class": "small",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-18",
+      "orbit": {
+        "semi_major_axis_km": 7072.1,
+        "inclination_deg": 97.1,
+        "raan_deg": 240.8,
+        "phase_deg": 77.1
+      },
+      "size_class": "small",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-19",
+      "orbit": {
+        "semi_major_axis_km": 7087.3,
+        "inclination_deg": 97.1,
+        "raan_deg": 170.3,
+        "phase_deg": 146.5
+      },
+      "size_class": "small",
+      "priority": 1
+    },
+    {
+      "debris_id": "DEB-20",
+      "orbit": {
+        "semi_major_axis_km": 7089.8,
+        "inclination_deg": 97.4,
+        "raan_deg": 148.0,
+        "phase_deg": 311.0
+      },
+      "size_class": "small",
+      "priority": 1
+    },
+    {
+      "debris_id": "DEB-21",
+      "orbit": {
+        "semi_major_axis_km": 7071.8,
+        "inclination_deg": 98.3,
+        "raan_deg": 288.2,
+        "phase_deg": 39.3
+      },
+      "size_class": "small",
+      "priority": 2
+    },
+    {
+      "debris_id": "DEB-22",
+      "orbit": {
+        "semi_major_axis_km": 7086.1,
+        "inclination_deg": 96.9,
+        "raan_deg": 66.1,
+        "phase_deg": 166.5
+      },
+      "size_class": "small",
+      "priority": 4
+    },
+    {
+      "debris_id": "DEB-23",
+      "orbit": {
+        "semi_major_axis_km": 7094.2,
+        "inclination_deg": 98.6,
+        "raan_deg": 35.2,
+        "phase_deg": 234.8
+      },
+      "size_class": "large",
+      "priority": 1
+    },
+    {
+      "debris_id": "DEB-24",
+      "orbit": {
+        "semi_major_axis_km": 7099.1,
+        "inclination_deg": 98.8,
+        "raan_deg": 305.5,
+        "phase_deg": 59.9
+      },
+      "size_class": "medium",
+      "priority": 4
+    },
+    {
+      "debris_id": "DEB-25",
+      "orbit": {
+        "semi_major_axis_km": 7076.4,
+        "inclination_deg": 97.5,
+        "raan_deg": 21.1,
+        "phase_deg": 136.4
+      },
+      "size_class": "medium",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-26",
+      "orbit": {
+        "semi_major_axis_km": 7097.8,
+        "inclination_deg": 98.5,
+        "raan_deg": 102.7,
+        "phase_deg": 250.8
+      },
+      "size_class": "large",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-27",
+      "orbit": {
+        "semi_major_axis_km": 7089.9,
+        "inclination_deg": 97.7,
+        "raan_deg": 68.4,
+        "phase_deg": 78.4
+      },
+      "size_class": "small",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-28",
+      "orbit": {
+        "semi_major_axis_km": 7092.1,
+        "inclination_deg": 96.7,
+        "raan_deg": 112.9,
+        "phase_deg": 18.1
+      },
+      "size_class": "medium",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-29",
+      "orbit": {
+        "semi_major_axis_km": 7097.6,
+        "inclination_deg": 97.8,
+        "raan_deg": 20.5,
+        "phase_deg": 182.8
+      },
+      "size_class": "small",
+      "priority": 1
+    },
+    {
+      "debris_id": "DEB-30",
+      "orbit": {
+        "semi_major_axis_km": 7087.9,
+        "inclination_deg": 98.2,
+        "raan_deg": 84.7,
+        "phase_deg": 43.2
+      },
+      "size_class": "large",
+      "priority": 2
+    },
+    {
+      "debris_id": "DEB-31",
+      "orbit": {
+        "semi_major_axis_km": 7087.4,
+        "inclination_deg": 96.6,
+        "raan_deg": 29.5,
+        "phase_deg": 236.7
+      },
+      "size_class": "large",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-32",
+      "orbit": {
+        "semi_major_axis_km": 7079.5,
+        "inclination_deg": 97.2,
+        "raan_deg": 241.1,
+        "phase_deg": 113.1
+      },
+      "size_class": "medium",
+      "priority": 4
+    },
+    {
+      "debris_id": "DEB-33",
+      "orbit": {
+        "semi_major_axis_km": 7073.9,
+        "inclination_deg": 98.1,
+        "raan_deg": 164.6,
+        "phase_deg": 334.4
+      },
+      "size_class": "small",
+      "priority": 1
+    },
+    {
+      "debris_id": "DEB-34",
+      "orbit": {
+        "semi_major_axis_km": 7083.7,
+        "inclination_deg": 99.0,
+        "raan_deg": 358.6,
+        "phase_deg": 26.4
+      },
+      "size_class": "small",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-35",
+      "orbit": {
+        "semi_major_axis_km": 7078.0,
+        "inclination_deg": 98.8,
+        "raan_deg": 317.1,
+        "phase_deg": 316.5
+      },
+      "size_class": "medium",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-36",
+      "orbit": {
+        "semi_major_axis_km": 7074.7,
+        "inclination_deg": 98.6,
+        "raan_deg": 253.3,
+        "phase_deg": 220.2
+      },
+      "size_class": "large",
+      "priority": 5
+    },
+    {
+      "debris_id": "DEB-37",
+      "orbit": {
+        "semi_major_axis_km": 7070.2,
+        "inclination_deg": 98.5,
+        "raan_deg": 107.8,
+        "phase_deg": 238.8
+      },
+      "size_class": "small",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-38",
+      "orbit": {
+        "semi_major_axis_km": 7073.5,
+        "inclination_deg": 96.8,
+        "raan_deg": 199.2,
+        "phase_deg": 98.0
+      },
+      "size_class": "large",
+      "priority": 2
+    },
+    {
+      "debris_id": "DEB-39",
+      "orbit": {
+        "semi_major_axis_km": 7091.5,
+        "inclination_deg": 97.0,
+        "raan_deg": 228.3,
+        "phase_deg": 95.0
+      },
+      "size_class": "medium",
+      "priority": 3
+    },
+    {
+      "debris_id": "DEB-40",
+      "orbit": {
+        "semi_major_axis_km": 7097.2,
+        "inclination_deg": 98.6,
+        "raan_deg": 33.2,
+        "phase_deg": 152.5
+      },
+      "size_class": "medium",
+      "priority": 1
+    }
+  ]
+}
