@@ -120,3 +120,7 @@ Each timestep:
 3. **Run auction** -- unassigned satellites bid on uncaptured debris using the cheapest-return-station scoring function
 4. **Check collisions** -- pairwise close-approach prediction; the better-fueled, lower-priority satellite performs an avoidance burn
 5. **Record frame** -- snapshot the mission graph for the replay viewer
+
+## Demo
+
+<img width="1279" height="673" alt="image" src="https://github.com/user-attachments/assets/fb24a402-d1b8-485e-b72a-fa343c0c66a6" />
