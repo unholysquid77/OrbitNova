@@ -403,10 +403,14 @@ def write_html_viewer(output_path: str | Path, timeline: dict) -> Path:
     }}
 
     function render(frame) {{
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
       const scale = 290 / DATA.max_radius_km;
 
-      drawEarth();
+      try {{
+        if (!frame || !frame.graph || !frame.graph.nodes || frame.graph.nodes.length === 0) {{
+          throw new Error('frame has no nodes');
+        }}
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        drawEarth();
       frame.orbits.forEach(orbit => drawOrbitPath(orbit, scale));
 
       const positions = Object.fromEntries(frame.graph.nodes.map(node => [node.id, node.position]));
@@ -421,12 +425,14 @@ def write_html_viewer(output_path: str | Path, timeline: dict) -> Path:
         }}
       }}
       lastDebrisIds = currentDebrisIds;
-      const edges = frame.graph.edges.map(edge => {{
-        const a = project(positions[edge.source], scale);
-        const b = project(positions[edge.target], scale);
-        const avgDepth = (a[2] + b[2]) / 2;
-        return {{ edge, a, b, avgDepth }};
-      }}).sort((l, r) => l.avgDepth - r.avgDepth);
+      const edges = frame.graph.edges
+        .filter(edge => positions[edge.source] && positions[edge.target])
+        .map(edge => {{
+          const a = project(positions[edge.source], scale);
+          const b = project(positions[edge.target], scale);
+          const avgDepth = (a[2] + b[2]) / 2;
+          return {{ edge, a, b, avgDepth }};
+        }}).sort((l, r) => l.avgDepth - r.avgDepth);
       projectedEdges = edges;
 
       edges.forEach(({{ edge, a, b }}) => {{
@@ -553,16 +559,23 @@ def write_html_viewer(output_path: str | Path, timeline: dict) -> Path:
       }} else {{
         hoverCard.textContent = "Hover a node or edge to inspect it.";
       }}
+
+      }} catch(e) {{
+        hoverCard.textContent = 'RENDER ERROR at frame ' + frameIndex + ': ' + (e && e.message || e);
+      }}
     }}
 
     function tick() {{
       const frame = DATA.frames[frameIndex];
-      render(frame);
+      if (frame && frame.graph && frame.graph.nodes && frame.graph.nodes.length > 0) {{
+        render(frame);
+      }}
       if (playing) {{
         frameIndex = (frameIndex + 1) % DATA.frames.length;
       }}
-      window.setTimeout(tick, 960 - Number(speed.value));
+      lastTick = window.setTimeout(tick, Math.max(30, 960 - Number(speed.value)));
     }}
+    let lastTick = null;
 
     toggle.addEventListener("click", () => {{
       playing = !playing;
